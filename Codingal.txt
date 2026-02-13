@@ -1,0 +1,1 @@
+Codingal is a platform for learning coding.It provides interactive coding challenges and projects.
